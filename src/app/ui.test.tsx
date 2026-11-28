@@ -6,7 +6,8 @@ import type { TourismItem } from "../shared/contracts.ts";
 import { detailPath, sectionAt } from "./kinds.ts";
 import { match } from "./router.tsx";
 import { daysOf, guestPath, readGuestHash, readShareHash, sharePath } from "./trips.tsx";
-import { formatDay, formatWhen, ProvenanceBadge, ProviderHandoff, SourceNote, StatusBadge, subtitle } from "./ui.tsx";
+import type { MediaAsset } from "../shared/media.ts";
+import { formatDay, formatWhen, MediaCredit, ProvenanceBadge, ProviderHandoff, SourceNote, StatusBadge, subtitle } from "./ui.tsx";
 
 const item = (kind: TourismItem["kind"], fields: Record<string, string>): TourismItem => ({ id: "x", kind, version: 1, fields: { title: "Sample", ...fields } }) as TourismItem;
 const token = "a".repeat(43);
@@ -114,4 +115,14 @@ test("back-to-back trip stops link to Maps directions only between real places",
   assert.match(html, /rel="noopener noreferrer"/);
   assert.equal(renderToStaticMarkup(<StopLink from={stop("destination", "Fort Margherita")} to={stop("transportation", "Boat to Bako")} />), "");
   assert.equal(renderToStaticMarkup(<StopLink from={stop("accommodation", "Riverside heritage hotel", "illustrative")} to={stop("destination", "Fort Margherita")} />), "");
+});
+
+test("photo credits link the licence and source, or name the business for photos used with permission", () => {
+  const photo = { kind: "photo", author: "A. Photographer", licence: "CC BY 2.0", licenceUrl: "https://creativecommons.org/licenses/by/2.0/",
+    source: "Flickr", sourceUrl: "https://www.flickr.com/photos/someone/1/" } as MediaAsset;
+  const licensed = renderToStaticMarkup(<MediaCredit asset={photo} />);
+  assert.match(licensed, /href="https:\/\/creativecommons\.org\/licenses\/by\/2\.0\/"/);
+  assert.match(licensed, /via <a href="https:\/\/www\.flickr\.com/);
+  const supplied = renderToStaticMarkup(<MediaCredit asset={{ ...photo, author: "Kim Joo", licence: "Used with permission", licenceUrl: "", sourceUrl: "" }} />);
+  assert.equal(supplied, "Photo: Kim Joo, used with permission");
 });

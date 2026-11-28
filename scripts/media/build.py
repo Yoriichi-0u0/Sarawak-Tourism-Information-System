@@ -6,7 +6,9 @@ licence is not one STIS accepts. It then downloads a 1600 px rendition into a ca
 repository, resizes it with macOS `sips`, encodes AVIF (avifenc) and WebP (cwebp) without metadata into
 public/media, and writes the typed manifest src/shared/mediaLibrary.ts. Flickr sources are checked the same way
 through Flickr's public oEmbed endpoint, which reports the current licence and author; Flickr serves at most
-1024 px without an API key. Local sources (generated illustrations) go through the same pipeline. Encoded files that already exist are kept, so adding a source
+1024 px without an API key. Photos a business supplied with permission ("permission": a file in
+scripts/media/originals, "author": the business) are credited as used with permission. Local sources (generated
+illustrations) go through the same pipeline. Encoded files that already exist are kept, so adding a source
 only encodes the new images. To re-encode an image (for example after changing its source file), delete its
 files in public/media first.
 
@@ -90,6 +92,16 @@ def main():
             if not os.path.exists(original):
                 open(original, "wb").write(fetch(info["url"]))
                 time.sleep(1)
+        elif "permission" in source:
+            # A photo the business supplied for STIS to use. The source names the business that gave permission.
+            if not source.get("author"): sys.exit(f"{source['id']}: name who gave permission in 'author'")
+            from PIL import Image
+            with Image.open(os.path.join(ROOT, source["permission"])) as image:
+                image.convert("RGB").save(original, quality=95)
+            credit = {"kind": "photo", "author": source["author"], "licence": "Used with permission", "licenceUrl": "",
+                      "source": "the business", "sourceUrl": "", "title": os.path.basename(source["permission"]),
+                      "changes": "Resized, cropped for display and re-encoded as AVIF and WebP; metadata removed",
+                      "originalSize": list(size(original))}
         else:
             if TOOLS: run("sips", "-s", "format", "jpeg", os.path.join(ROOT, source["local"]), "--out", original)
             else:

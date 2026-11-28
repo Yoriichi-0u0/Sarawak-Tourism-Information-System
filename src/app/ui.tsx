@@ -129,6 +129,7 @@ const roleLabel = { exact: "Photo", representative: "Representative photo", illu
 
 export function MediaCredit({ asset }: { asset: MediaAsset }) {
   if (asset.kind === "illustration") return <>AI-generated illustration, not a photograph of a real place or business.</>;
+  if (!asset.sourceUrl) return <>Photo: {asset.author}, used with permission</>;
   return <>Photo: {asset.author}, <a href={asset.licenceUrl || asset.sourceUrl} target="_blank" rel="noopener noreferrer">{asset.licence}<span className="sr-only"> licence (opens an external site)</span></a>, via <a href={asset.sourceUrl} target="_blank" rel="noopener noreferrer">{asset.source}<span className="sr-only"> (opens an external site)</span></a></>;
 }
 

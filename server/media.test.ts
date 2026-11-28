@@ -17,7 +17,9 @@ test("every library image records its subject, author, licence and source, with 
   for (const asset of mediaLibrary) {
     assert.ok(asset.alt.length >= 20 && !/^(image|photo) of/i.test(asset.alt), `${asset.id}: descriptive alt text`);
     assert.ok(asset.subject && asset.author && asset.changes, `${asset.id}: subject, author, changes`);
-    if (asset.kind === "photo") {
+    if (asset.kind === "photo" && asset.licence === "Used with permission") {
+      assert.ok(asset.author && !asset.sourceUrl && !asset.licenceUrl, `${asset.id}: credits the business that gave permission`);
+    } else if (asset.kind === "photo") {
       assert.match(asset.licence, accepted, `${asset.id}: accepted licence`);
       assert.match(asset.sourceUrl, /^https:\/\/(commons\.wikimedia\.org\/wiki\/File:|www\.flickr\.com\/photos\/[^/]+\/\d+\/$)/, `${asset.id}: source page`);
       if (!/^(CC0|Public domain)$/.test(asset.licence)) assert.match(asset.licenceUrl, /^https?:\/\/creativecommons\.org\//, `${asset.id}: licence link`);

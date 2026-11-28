@@ -12,8 +12,9 @@ const fromConsole = new Set(consoleRecords.map(({ id }) => id));
 const label = (record: (typeof records)[number]) => fromConsole.has(record.id) ? `${record.fields.title} (console)` : record.id;
 const used = (asset: MediaAsset) => records.filter((record) => record.fields.image === asset.id)
   .map((record) => `${label(record)}${mediaRole(asset, record.id) === "exact" ? "" : " (rep.)"}`).join(", ") || "home hero";
-const rows = mediaLibrary.map((asset) => `| \`${asset.id}\` | ${asset.subject} | ${asset.kind === "photo"
-  ? `[${asset.title.replace(/\|/g, "\\|")}](${asset.sourceUrl})` : "Local generated asset"} | ${asset.author} | ${asset.licence} | ${used(asset)} |`);
+const source = (asset: MediaAsset) => asset.kind !== "photo" ? "Local generated asset"
+  : asset.sourceUrl ? `[${asset.title.replace(/\|/g, "\\|")}](${asset.sourceUrl})` : `Supplied by the business (\`${asset.title}\`)`;
+const rows = mediaLibrary.map((asset) => `| \`${asset.id}\` | ${asset.subject} | ${source(asset)} | ${asset.author} | ${asset.licence} | ${used(asset)} |`);
 const unimaged = records.filter((record) => !record.fields.image).map(label);
 
 writeFileSync("docs/full-system/media.md", `# Media inventory and policy
