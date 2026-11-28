@@ -6,6 +6,7 @@ import { test } from "node:test";
 import { fieldSpecs } from "../src/shared/catalogue.ts";
 import { mediaAsset, mediaLibrary, mediaRole } from "../src/shared/media.ts";
 import { catalogue as curatedRecords } from "./content/catalogue.ts";
+import { consoleRecords } from "./content/console.ts";
 import { TourismRecord } from "./domain.ts";
 
 const accepted = /^(CC0|Public domain|CC BY(-SA)? (2\.0|2\.5|3\.0|4\.0))$/;
@@ -26,9 +27,10 @@ test("every library image records its subject, author, licence and source, with 
   }
 });
 
-test("curated records only use library images, and exact-match claims are consistent", () => {
-  const records = new Map(curatedRecords.map((record) => [record.id, record]));
-  for (const record of curatedRecords) {
+test("curated and console records only use library images, and exact-match claims are consistent", () => {
+  const all = [...curatedRecords, ...consoleRecords];
+  const records = new Map(all.map((record) => [record.id, record]));
+  for (const record of all) {
     const image = record.fields.image;
     if (image) assert.ok(mediaAsset(image), `${record.id} uses unknown image ${image}`);
   }

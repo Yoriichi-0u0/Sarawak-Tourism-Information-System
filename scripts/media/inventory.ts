@@ -1,15 +1,20 @@
-// Writes docs/full-system/media.md from the media library and the curated catalogue.
+// Writes docs/full-system/media.md from the media library, the curated catalogue and the staff-console snapshot.
 // Usage: node --import tsx scripts/media/inventory.ts
 import { writeFileSync } from "node:fs";
 
 import { catalogue } from "../../server/content/catalogue.ts";
+import { consoleRecords } from "../../server/content/console.ts";
 import { mediaLibrary, mediaRole, type MediaAsset } from "../../src/shared/media.ts";
 
-const used = (asset: MediaAsset) => catalogue.filter((record) => record.fields.image === asset.id)
-  .map((record) => `${record.id}${mediaRole(asset, record.id) === "exact" ? "" : " (rep.)"}`).join(", ") || "home hero";
+// Console records have random IDs, so they are listed by title.
+const records = [...catalogue, ...consoleRecords];
+const fromConsole = new Set(consoleRecords.map(({ id }) => id));
+const label = (record: (typeof records)[number]) => fromConsole.has(record.id) ? `${record.fields.title} (console)` : record.id;
+const used = (asset: MediaAsset) => records.filter((record) => record.fields.image === asset.id)
+  .map((record) => `${label(record)}${mediaRole(asset, record.id) === "exact" ? "" : " (rep.)"}`).join(", ") || "home hero";
 const rows = mediaLibrary.map((asset) => `| \`${asset.id}\` | ${asset.subject} | ${asset.kind === "photo"
   ? `[${asset.title.replace(/\|/g, "\\|")}](${asset.sourceUrl})` : "Local generated asset"} | ${asset.author} | ${asset.licence} | ${used(asset)} |`);
-const unimaged = catalogue.filter((record) => !record.fields.image).map((record) => record.id);
+const unimaged = records.filter((record) => !record.fields.image).map(label);
 
 writeFileSync("docs/full-system/media.md", `# Media inventory and policy
 
