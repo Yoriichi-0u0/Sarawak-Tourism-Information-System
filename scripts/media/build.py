@@ -5,15 +5,21 @@ For each Wikimedia Commons source it re-reads the licence and author from the Co
 licence is not one STIS accepts. It then downloads a 1600 px rendition into a cache folder outside the
 repository, resizes it with macOS `sips`, encodes AVIF (avifenc) and WebP (cwebp) without metadata into
 public/media, and writes the typed manifest src/shared/mediaLibrary.ts. Local sources (generated
-illustrations) go through the same pipeline.
+illustrations) go through the same pipeline. Encoded files that already exist are kept, so adding a source
+only encodes the new images. To re-encode an image (for example after changing its source file), delete its
+files in public/media first.
+
+Where sips, cwebp or avifenc is missing (for example on Windows), it resizes and encodes with Pillow instead,
+which needs Pillow 11.3 or later for AVIF. If Pillow is installed in your user site-packages, run without -I.
 
 Usage: python3 -I scripts/media/build.py --cache <folder outside the repo>
 """
-import argparse, html, json, os, re, subprocess, sys, time, urllib.error, urllib.parse, urllib.request
+import argparse, html, json, os, re, shutil, subprocess, sys, time, urllib.error, urllib.parse, urllib.request
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 WIDTHS = [480, 960, 1600]
 UA = "STIS-media-sync/1.0 (educational non-commercial project)"
+TOOLS = all(shutil.which(tool) for tool in ("sips", "cwebp", "avifenc"))
 ACCEPTED = re.compile(r"^(CC0|Public domain|CC BY(-SA)? (2\.0|2\.5|3\.0|4\.0))$", re.I)
 
 def api(title):
@@ -38,6 +44,9 @@ def run(*args):
     subprocess.run(args, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
 
 def size(path):
+    if not TOOLS:
+        from PIL import Image
+        with Image.open(path) as image: return image.size
     out = subprocess.run(["sips", "-g", "pixelWidth", "-g", "pixelHeight", path], check=True, capture_output=True, text=True).stdout
     return int(re.search(r"pixelWidth: (\d+)", out)[1]), int(re.search(r"pixelHeight: (\d+)", out)[1])
 
@@ -49,7 +58,7 @@ def main():
     os.makedirs(cache, exist_ok=True)
     out_dir = os.path.join(ROOT, "public", "media")
     os.makedirs(out_dir, exist_ok=True)
-    sources = json.load(open(os.path.join(ROOT, "scripts", "media", "sources.json")))
+    sources = json.load(open(os.path.join(ROOT, "scripts", "media", "sources.json"), encoding="utf-8"))
     library = []
     for source in sources:
         original = os.path.join(cache, f"{source['id']}.jpg")
@@ -68,24 +77,37 @@ def main():
                 open(original, "wb").write(fetch(info["thumburl"]))
                 time.sleep(1)
         else:
-            run("sips", "-s", "format", "jpeg", os.path.join(ROOT, source["local"]), "--out", original)
+            if TOOLS: run("sips", "-s", "format", "jpeg", os.path.join(ROOT, source["local"]), "--out", original)
+            else:
+                from PIL import Image
+                with Image.open(os.path.join(ROOT, source["local"])) as image: image.convert("RGB").save(original, quality=95)
             credit = {"kind": "illustration", "author": "Generated with an AI image model for STIS", "licence": "STIS project asset",
                       "licenceUrl": "", "source": "STIS", "sourceUrl": "", "title": source["subject"],
                       "changes": "Re-encoded as AVIF and WebP", "originalSize": list(size(original))}
         width, height = size(original)
         built = []
         for target in [w for w in WIDTHS if w <= width] or [width]:
-            resized = os.path.join(cache, f"{source['id']}-{target}.jpg")
-            run("sips", "--resampleWidth", str(target), original, "--out", resized)
             base = os.path.join(out_dir, f"{source['id']}-{target}")
-            run("cwebp", "-quiet", "-q", "76", "-m", "6", "-metadata", "none", resized, "-o", f"{base}.webp")
-            run("avifenc", "-q", "55", "-s", "6", "--ignore-exif", "--ignore-xmp", resized, f"{base}.avif")
             built.append(target)
+            if os.path.exists(f"{base}.webp") and os.path.exists(f"{base}.avif"): continue
+            resized = os.path.join(cache, f"{source['id']}-{target}.jpg")
+            if TOOLS:
+                run("sips", "--resampleWidth", str(target), original, "--out", resized)
+                run("cwebp", "-quiet", "-q", "76", "-m", "6", "-metadata", "none", resized, "-o", f"{base}.webp")
+                run("avifenc", "-q", "55", "-s", "6", "--ignore-exif", "--ignore-xmp", resized, f"{base}.avif")
+            else:
+                from PIL import Image, ImageOps
+                with Image.open(original) as image:
+                    image = ImageOps.exif_transpose(image).convert("RGB")
+                    image = image.resize((target, round(image.height * target / image.width)), Image.Resampling.LANCZOS)
+                    # Pillow writes no EXIF or XMP unless asked, so the encoded files carry no metadata.
+                    image.save(f"{base}.webp", "WEBP", quality=76, method=6)
+                    image.save(f"{base}.avif", "AVIF", quality=55, speed=6)
         library.append({"id": source["id"], "subject": source["subject"], "alt": source["alt"], "recordIds": source["recordIds"],
                         "focus": source["focus"], "width": width, "height": height, "widths": built, **credit})
         print(f"{source['id']}: {credit['licence']} · {credit['author'][:40]} · {built}", file=sys.stderr)
     header = "// Generated by scripts/media/build.py from scripts/media/sources.json. Do not edit by hand.\n"
     body = "import type { MediaAsset } from \"./media.ts\";\n\nexport const mediaLibrary: MediaAsset[] = " + json.dumps(library, indent=2, ensure_ascii=False) + ";\n"
-    open(os.path.join(ROOT, "src", "shared", "mediaLibrary.ts"), "w").write(header + body)
+    open(os.path.join(ROOT, "src", "shared", "mediaLibrary.ts"), "w", encoding="utf-8", newline="\n").write(header + body)
 
 main()
