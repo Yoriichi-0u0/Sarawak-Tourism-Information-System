@@ -46,10 +46,11 @@ Tested fix for "city centre": searching **"Kuching, Sarawak, Malaysia"** lands a
 5. `5-trip-booked-badge.jpg`: "Booked with ebooking.sarawak.gov.my · 20 Dec 2026 – 21 Dec 2026"
 6. `6-transport-maps-directions.jpg`: "Directions in Google Maps" on a transport leg
 7. `7-google-maps-route-103.jpg`: where that button leads (bus 103 to Semenggoh)
+8. `8-booking-com-dates-filled.jpg`: a Booking.com hotel page opened from a dated STIS link, with the trip dates filled in
 
-Screenshots 1–6 were retaken signed out on 28 Nov 2026, on a guest test trip that was deleted afterwards, so they show the tourist view. Screenshot 7 is Google's own page.
+Screenshots 1–6 were retaken signed out on 28 Nov 2026, on a guest test trip that was deleted afterwards, so they show the tourist view. Screenshots 7 and 8 are Google's and Booking.com's own pages.
 
 ## Still to verify, and what was checked by hand
 
 - **The "Did you book it?" prompt in a real browser:** the prompt in screenshot 3 was triggered by hand, because the in-app browser doesn't fire the tab-return event. Checked by hand in a real browser on 28 Nov 2026: it appeared.
-- **Booking.com date filling** on a real page: no stay links to Booking.com yet.
+- **Booking.com date filling:** checked on 28 Nov 2026 with links built by `providerLink` for a stay from 20 to 21 Dec 2026. Both a hotel page (`/hotel/my/the-waterfront.html`) and a city page (`/city/my/kuching.html`) opened with "Sun, Dec 20 — Mon, Dec 21" filled in (screenshot 8). No published stay links to Booking.com yet, so this was checked outside a trip.
