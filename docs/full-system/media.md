@@ -19,7 +19,7 @@ The gallery's licence page says CC0 but adds conditions: no commercial use, cred
 
 The eleven generated images in `public/images` from the first prototype (commit `164b7b1`) have been removed. Several were invented likenesses of real places: the "Borneo Cultures Museum" image showed a building that does not exist, and one generated cave stood in for both Mulu and Niah. Two neutral images, a hotel room and a cafe, are kept as labelled illustrations for demonstration listings.
 
-## Inventory (37 images)
+## Inventory (44 images)
 
 | ID | Subject | Source | Author | Licence | Used by (rep. = representative) |
 |---|---|---|---|---|---|
@@ -58,7 +58,14 @@ The eleven generated images in `public/images` from the first prototype (commit 
 | `siniawan-old-street` | Siniawan old shophouse street, home of the night market | [Siniawan night market.jpg](https://commons.wikimedia.org/wiki/File:Siniawan_night_market.jpg) | Cerevisae | CC BY-SA 4.0 | Siniawan Night Market (console) |
 | `tua-pek-kong-temple` | Tua Pek Kong Temple, Kuching | [Tokong Tua Pek Kong di Bandaraya Kuching.jpg](https://commons.wikimedia.org/wiki/File:Tokong_Tua_Pek_Kong_di_Bandaraya_Kuching.jpg) | Meandkancil2020 | CC BY-SA 4.0 | Tua Pek Kong Temple (console) |
 | `wind-cave` | Inside the Wind Cave, Bau | [Sarawakwindcave.jpg](https://commons.wikimedia.org/wiki/File:Sarawakwindcave.jpg) | Alex Gooi | CC BY 2.0 | Wind Cave Nature Reserve (console) |
+| `choon-hui-laksa` | A bowl of Sarawak laksa at Choon Hui Cafe, Kuching | [Laksa Sarawak from Choon Hui.jpg](https://commons.wikimedia.org/wiki/File:Laksa_Sarawak_from_Choon_Hui.jpg) | Richx10 | CC BY-SA 4.0 | Choon Hui Cafe (console) |
+| `butter-prawns` | Butter prawns from a Malaysian hawker stall (photographed in Penang) | [Butter Prawns Batu Ferringhi.JPG](https://commons.wikimedia.org/wiki/File:Butter_Prawns_Batu_Ferringhi.JPG) | DTW | CC BY-SA 3.0 | demo-miri-seafood (rep.) |
+| `top-spot-sign` | Neon prawn sign of Top Spot Food Court, Kuching | [Top Spot](https://www.flickr.com/photos/91451979@N00/20994732810/) | John Mason | CC BY 2.0 | Top Spot Food Court (console) |
+| `james-brooke-bistro` | James Brooke Bistro & Cafe on the Kuching Waterfront | [James Brooke Bistro & Cafe](https://www.flickr.com/photos/63258847@N02/11821601423/) | Dustin Iskandar | CC BY 2.0 | James Brooke Bistro & Cafe (console) |
+| `lepau-entrance` | Entrance of Lepau Restaurant, Kuching, at night | Supplied by the business (`lepau-entrance.jpg`) | Lepau Restaurant | Used with permission | lepau-restaurant |
+| `kim-joo-shopfront` | Kim Joo coffee shop sign and noodle stall, Kuching | Supplied by the business (`kim-joo-shopfront.jpg`) | Kim Joo | Used with permission | Kim Joo (console) |
+| `zhun-san-yen-buffet` | Vegetarian dishes on the buffet at Zhun San Yen, Kuching | Supplied by the business (`zhun-san-yen-buffet.jpg`) | Zhun San Yen Vegetarian | Used with permission | Zhun San Yen Vegetarian (console) |
 | `generated-hotel-room` | AI-generated illustration of a hotel room | Local generated asset | Generated with an AI image model for STIS | STIS project asset | demo-riverside-hotel (rep.), demo-santubong-resort (rep.), demo-city-hostel (rep.), demo-miri-hotel (rep.) |
 | `generated-cafe` | AI-generated illustration of a cafe courtyard | Local generated asset | Generated with an AI image model for STIS | STIS project asset | demo-garden-kitchen (rep.) |
 
-Records without an image show their category icon: demo-longhouse-homestay, miri-airport-grab, miri-sentral-grab, lepau-restaurant, demo-miri-seafood, emergency-999, entry-requirements, park-admission, weather-warnings, health-basics, Choon Hui Cafe (console), James Brooke Bistro & Cafe (console), Kim Joo (console), Top Spot Food Court (console), Zhun San Yen Vegetarian (console).
+Records without an image show their category icon: demo-longhouse-homestay, miri-airport-grab, miri-sentral-grab, emergency-999, entry-requirements, park-admission, weather-warnings, health-basics.

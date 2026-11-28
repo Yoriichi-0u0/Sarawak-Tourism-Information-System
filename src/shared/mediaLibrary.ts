@@ -960,6 +960,195 @@ export const mediaLibrary: MediaAsset[] = [
     ]
   },
   {
+    "id": "choon-hui-laksa",
+    "subject": "A bowl of Sarawak laksa at Choon Hui Cafe, Kuching",
+    "alt": "A bowl of Sarawak laksa with prawns, chicken strips, omelette and coriander in an orange broth, served at Choon Hui Cafe",
+    "recordIds": [
+      "49c7dffa-4588-4e9f-9e08-7445cd89db5b"
+    ],
+    "focus": "50% 55%",
+    "width": 1920,
+    "height": 2560,
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "kind": "photo",
+    "author": "Richx10",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Laksa_Sarawak_from_Choon_Hui.jpg",
+    "title": "Laksa Sarawak from Choon Hui.jpg",
+    "changes": "Resized, cropped for display and re-encoded as AVIF and WebP; metadata removed",
+    "originalSize": [
+      2160,
+      2880
+    ]
+  },
+  {
+    "id": "butter-prawns",
+    "subject": "Butter prawns from a Malaysian hawker stall (photographed in Penang)",
+    "alt": "A white plate piled with butter prawns tossed with fried egg floss and curry leaves",
+    "recordIds": [],
+    "focus": "50% 50%",
+    "width": 1920,
+    "height": 1440,
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "kind": "photo",
+    "author": "DTW",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Butter_Prawns_Batu_Ferringhi.JPG",
+    "title": "Butter Prawns Batu Ferringhi.JPG",
+    "changes": "Resized, cropped for display and re-encoded as AVIF and WebP; metadata removed",
+    "originalSize": [
+      4000,
+      3000
+    ]
+  },
+  {
+    "id": "top-spot-sign",
+    "subject": "Neon prawn sign of Top Spot Food Court, Kuching",
+    "alt": "A red neon sign reading Top Spot with a large neon prawn above it, glowing against the night sky",
+    "recordIds": [
+      "f59eb58a-5637-44bb-b606-cf369875d8c5"
+    ],
+    "focus": "50% 45%",
+    "width": 1024,
+    "height": 768,
+    "widths": [
+      480,
+      960
+    ],
+    "kind": "photo",
+    "author": "John Mason",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "source": "Flickr",
+    "sourceUrl": "https://www.flickr.com/photos/91451979@N00/20994732810/",
+    "title": "Top Spot",
+    "changes": "Resized, cropped for display and re-encoded as AVIF and WebP; metadata removed",
+    "originalSize": [
+      1024,
+      768
+    ]
+  },
+  {
+    "id": "james-brooke-bistro",
+    "subject": "James Brooke Bistro & Cafe on the Kuching Waterfront",
+    "alt": "The pavilion-roofed James Brooke Bistro & Cafe lit up at dusk behind a row of tall palm trees on the Kuching Waterfront",
+    "recordIds": [
+      "87c7d3ec-f41c-4e9a-a101-7b49694c7512"
+    ],
+    "focus": "50% 60%",
+    "width": 1023,
+    "height": 682,
+    "widths": [
+      480,
+      960
+    ],
+    "kind": "photo",
+    "author": "Dustin Iskandar",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "source": "Flickr",
+    "sourceUrl": "https://www.flickr.com/photos/63258847@N02/11821601423/",
+    "title": "James Brooke Bistro & Cafe",
+    "changes": "Resized, cropped for display and re-encoded as AVIF and WebP; metadata removed",
+    "originalSize": [
+      1024,
+      682
+    ]
+  },
+  {
+    "id": "lepau-entrance",
+    "subject": "Entrance of Lepau Restaurant, Kuching, at night",
+    "alt": "The lit Lepau sign over the open entrance of the restaurant, with carved wooden screens, rattan lamps and dining tables inside",
+    "recordIds": [
+      "lepau-restaurant"
+    ],
+    "focus": "50% 40%",
+    "width": 960,
+    "height": 720,
+    "widths": [
+      480,
+      960
+    ],
+    "kind": "photo",
+    "author": "Lepau Restaurant",
+    "licence": "Used with permission",
+    "licenceUrl": "",
+    "source": "the business",
+    "sourceUrl": "",
+    "title": "lepau-entrance.jpg",
+    "changes": "Resized, cropped for display and re-encoded as AVIF and WebP; metadata removed",
+    "originalSize": [
+      960,
+      720
+    ]
+  },
+  {
+    "id": "kim-joo-shopfront",
+    "subject": "Kim Joo coffee shop sign and noodle stall, Kuching",
+    "alt": "The red and white Kim Joo shop sign above the coffee shop entrance, with the noodle stall's own Kim Joo sign below",
+    "recordIds": [
+      "4a5b5367-149b-47ef-a40f-f327ce7ccd36"
+    ],
+    "focus": "50% 30%",
+    "width": 1280,
+    "height": 780,
+    "widths": [
+      480,
+      960
+    ],
+    "kind": "photo",
+    "author": "Kim Joo",
+    "licence": "Used with permission",
+    "licenceUrl": "",
+    "source": "the business",
+    "sourceUrl": "",
+    "title": "kim-joo-shopfront.jpg",
+    "changes": "Resized, cropped for display and re-encoded as AVIF and WebP; metadata removed",
+    "originalSize": [
+      1280,
+      780
+    ]
+  },
+  {
+    "id": "zhun-san-yen-buffet",
+    "subject": "Vegetarian dishes on the buffet at Zhun San Yen, Kuching",
+    "alt": "Steel buffet trays of braised vegetarian mock fish with chilli, pumpkin cubes, and greens with black fungus",
+    "recordIds": [
+      "192da8bf-0a25-47ad-a761-0f2b98607428"
+    ],
+    "focus": "50% 60%",
+    "width": 960,
+    "height": 1280,
+    "widths": [
+      480,
+      960
+    ],
+    "kind": "photo",
+    "author": "Zhun San Yen Vegetarian",
+    "licence": "Used with permission",
+    "licenceUrl": "",
+    "source": "the business",
+    "sourceUrl": "",
+    "title": "zhun-san-yen-buffet.jpg",
+    "changes": "Resized, cropped for display and re-encoded as AVIF and WebP; metadata removed",
+    "originalSize": [
+      960,
+      1280
+    ]
+  },
+  {
     "id": "generated-hotel-room",
     "subject": "AI-generated illustration of a hotel room",
     "alt": "Illustration of a bright hotel room with a view of forested hills",

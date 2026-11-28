@@ -328,6 +328,78 @@
   "focus": "60% 40%"
  },
  {
+  "id": "choon-hui-laksa",
+  "commons": "File:Laksa Sarawak from Choon Hui.jpg",
+  "subject": "A bowl of Sarawak laksa at Choon Hui Cafe, Kuching",
+  "alt": "A bowl of Sarawak laksa with prawns, chicken strips, omelette and coriander in an orange broth, served at Choon Hui Cafe",
+  "recordIds": [
+   "49c7dffa-4588-4e9f-9e08-7445cd89db5b"
+  ],
+  "focus": "50% 55%"
+ },
+ {
+  "id": "butter-prawns",
+  "commons": "File:Butter Prawns Batu Ferringhi.JPG",
+  "subject": "Butter prawns from a Malaysian hawker stall (photographed in Penang)",
+  "alt": "A white plate piled with butter prawns tossed with fried egg floss and curry leaves",
+  "recordIds": [],
+  "focus": "50% 50%"
+ },
+ {
+  "id": "top-spot-sign",
+  "flickr": "https://www.flickr.com/photos/91451979@N00/20994732810/",
+  "author": "John Mason",
+  "subject": "Neon prawn sign of Top Spot Food Court, Kuching",
+  "alt": "A red neon sign reading Top Spot with a large neon prawn above it, glowing against the night sky",
+  "recordIds": [
+   "f59eb58a-5637-44bb-b606-cf369875d8c5"
+  ],
+  "focus": "50% 45%"
+ },
+ {
+  "id": "james-brooke-bistro",
+  "flickr": "https://www.flickr.com/photos/63258847@N02/11821601423/",
+  "subject": "James Brooke Bistro & Cafe on the Kuching Waterfront",
+  "alt": "The pavilion-roofed James Brooke Bistro & Cafe lit up at dusk behind a row of tall palm trees on the Kuching Waterfront",
+  "recordIds": [
+   "87c7d3ec-f41c-4e9a-a101-7b49694c7512"
+  ],
+  "focus": "50% 60%"
+ },
+ {
+  "id": "lepau-entrance",
+  "permission": "scripts/media/originals/lepau-entrance.jpg",
+  "author": "Lepau Restaurant",
+  "subject": "Entrance of Lepau Restaurant, Kuching, at night",
+  "alt": "The lit Lepau sign over the open entrance of the restaurant, with carved wooden screens, rattan lamps and dining tables inside",
+  "recordIds": [
+   "lepau-restaurant"
+  ],
+  "focus": "50% 40%"
+ },
+ {
+  "id": "kim-joo-shopfront",
+  "permission": "scripts/media/originals/kim-joo-shopfront.jpg",
+  "author": "Kim Joo",
+  "subject": "Kim Joo coffee shop sign and noodle stall, Kuching",
+  "alt": "The red and white Kim Joo shop sign above the coffee shop entrance, with the noodle stall's own Kim Joo sign below",
+  "recordIds": [
+   "4a5b5367-149b-47ef-a40f-f327ce7ccd36"
+  ],
+  "focus": "50% 30%"
+ },
+ {
+  "id": "zhun-san-yen-buffet",
+  "permission": "scripts/media/originals/zhun-san-yen-buffet.jpg",
+  "author": "Zhun San Yen Vegetarian",
+  "subject": "Vegetarian dishes on the buffet at Zhun San Yen, Kuching",
+  "alt": "Steel buffet trays of braised vegetarian mock fish with chilli, pumpkin cubes, and greens with black fungus",
+  "recordIds": [
+   "192da8bf-0a25-47ad-a761-0f2b98607428"
+  ],
+  "focus": "50% 60%"
+ },
+ {
   "id": "generated-hotel-room",
   "local": "scripts/media/originals/generated-hotel-room.webp",
   "subject": "AI-generated illustration of a hotel room",

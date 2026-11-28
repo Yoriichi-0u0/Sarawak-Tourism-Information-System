@@ -239,7 +239,7 @@ const images: Record<string, string> = {
   "kuching-bako-bus": "kuching-city-bus", "bako-boat": "bako-boat", "kuching-semenggoh-bus": "kuching-city-bus",
   "kuching-airport-grab": "kuching-airport", "kuching-santubong-grab": "santubong-river", "kuching-mulu-flight": "maswings-atr",
   "miri-mulu-flight": "maswings-atr", "kuching-miri-coach": "kuching-sentral-coach", "demo-miri-niah-transfer": "niah-great-cave",
-  "mee-kolok-hj-salleh": "kolo-mee", "demo-laksa-breakfast": "sarawak-laksa", "demo-waterfront-food-court": "kuching-waterfront",
+  "mee-kolok-hj-salleh": "kolo-mee", "lepau-restaurant": "lepau-entrance", "demo-miri-seafood": "butter-prawns", "demo-laksa-breakfast": "sarawak-laksa", "demo-waterfront-food-court": "kuching-waterfront",
   "demo-garden-kitchen": "generated-cafe", "semenggoh-sightings": "semenggoh-orangutan", "gawai-etiquette": "longhouse",
   "mulu-weather-flights": "maswings-atr", "access-parks": "bako-boat",
 };
