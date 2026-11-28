@@ -289,7 +289,7 @@ try {
     await staff.waitForFunction(async () => (await fetch("/api/v1/catalog/event/demo-cultural-evening")).ok);
   });
   await check(staff, "Record history lists save, publish and withdrawal", async () => {
-    const text = await staff.locator(".panel", { hasText: "History" }).innerText();
+    const text = await staff.locator(".panel", { has: staff.getByRole("heading", { name: "History", exact: true }) }).innerText();
     if (!/Withdrew/.test(text) || !/Published/.test(text)) throw new Error(text);
   });
   await check(staff, "Admin creates a staff account", async () => {

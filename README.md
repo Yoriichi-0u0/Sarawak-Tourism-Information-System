@@ -2,7 +2,7 @@
 
 A full-stack tourism information system for Sarawak: explore destinations, accommodation, transportation, dining, events and visitor information, then plan, save and revisit itineraries. Staff maintain the published information.
 
-> This is the full system, live in production since 24 Nov 2026 (merged from `codex/full-system`, PR #8). The SWE30003 AS03 assessment release is preserved separately on `codex/as03-system` (commit `644443f`); its README, local SQLite runtime and submission package are unchanged there.
+> This is the full system, live in production since 24 Nov 2026 (merged from `codex/full-system`, PR #8). The SWE30003 AS03 report (S2 2026, Group 3) documents this system as tagged `as03-final`; a local run differs from the live site only in where PostgreSQL runs (PGlite on your machine, Supabase when hosted). The earlier SQLite prototype remains at commit `644443f`.
 
 ## Architecture in one paragraph
 
