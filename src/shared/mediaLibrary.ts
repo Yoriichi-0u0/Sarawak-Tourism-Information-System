@@ -597,6 +597,369 @@ export const mediaLibrary: MediaAsset[] = [
     ]
   },
   {
+    "id": "annah-rais-house",
+    "subject": "Old wooden stilt house at Annah Rais, Padawan",
+    "alt": "A weathered wooden house raised on stilts among trees and plants in the Bidayuh village of Annah Rais",
+    "recordIds": [
+      "e3695794-120d-4cb6-8a41-622575b1ac82"
+    ],
+    "focus": "55% 45%",
+    "width": 1357,
+    "height": 907,
+    "widths": [
+      480,
+      960
+    ],
+    "kind": "photo",
+    "author": "Peter Gronemann from Switzerland",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ana_Rais_(3679479656).jpg",
+    "title": "Ana Rais (3679479656).jpg",
+    "changes": "Resized, cropped for display and re-encoded as AVIF and WebP; metadata removed",
+    "originalSize": [
+      1357,
+      907
+    ]
+  },
+  {
+    "id": "chinese-history-museum",
+    "subject": "Chinese History Museum on the Kuching Waterfront",
+    "alt": "The pale pink single-storey Chinese History Museum behind a lawn and trees on the Kuching Waterfront",
+    "recordIds": [
+      "fbb8543c-d067-40cf-848e-8b87efc5324e"
+    ],
+    "focus": "50% 60%",
+    "width": 1920,
+    "height": 1281,
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "kind": "photo",
+    "author": "Graystravels",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chinese_History_Museum_-_Kuching.jpg",
+    "title": "Chinese History Museum - Kuching.jpg",
+    "changes": "Resized, cropped for display and re-encoded as AVIF and WebP; metadata removed",
+    "originalSize": [
+      5937,
+      3962
+    ]
+  },
+  {
+    "id": "damai-beach",
+    "subject": "Damai Beach on the Santubong peninsula",
+    "alt": "A wide sandy beach and calm sea at Damai, with a forested headland under a blue sky",
+    "recordIds": [
+      "63d78bef-e6cc-4b69-92e4-2f87d3125489"
+    ],
+    "focus": "50% 55%",
+    "width": 1920,
+    "height": 1280,
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "kind": "photo",
+    "author": "Bernard DUPONT from FRANCE",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beach_and_Jungle_(23847471645).jpg",
+    "title": "Beach and Jungle (23847471645).jpg",
+    "changes": "Resized, cropped for display and re-encoded as AVIF and WebP; metadata removed",
+    "originalSize": [
+      5229,
+      3486
+    ]
+  },
+  {
+    "id": "darul-hana-bridge",
+    "subject": "Darul Hana Bridge over the Sarawak River",
+    "alt": "The curving Darul Hana pedestrian bridge and its tall pylons across the Sarawak River, seen from the Waterfront promenade",
+    "recordIds": [
+      "1481f310-7e55-41f6-99f1-25e6b5ea4c7c"
+    ],
+    "focus": "50% 40%",
+    "width": 1920,
+    "height": 1080,
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "kind": "photo",
+    "author": "Fabio Achilli from Milano, Italy",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Darul_Hana_Bridge,_Kuching,_Sarawak.jpg",
+    "title": "Darul Hana Bridge, Kuching, Sarawak.jpg",
+    "changes": "Resized, cropped for display and re-encoded as AVIF and WebP; metadata removed",
+    "originalSize": [
+      4608,
+      2592
+    ]
+  },
+  {
+    "id": "fairy-cave",
+    "subject": "Inside Fairy Cave, Bau",
+    "alt": "Looking out from the dark interior of Fairy Cave through a wide opening fringed with rock formations towards green forest",
+    "recordIds": [
+      "79ddd71d-49b1-4afc-9070-e7c6800a6232"
+    ],
+    "focus": "50% 50%",
+    "width": 1920,
+    "height": 1280,
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "kind": "photo",
+    "author": "Borneo mobilegrapher",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fairy_Cave,_Bau,_Kuching_Sarawak,_Malaysia_07.jpg",
+    "title": "Fairy Cave, Bau, Kuching Sarawak, Malaysia 07.jpg",
+    "changes": "Resized, cropped for display and re-encoded as AVIF and WebP; metadata removed",
+    "originalSize": [
+      3600,
+      2400
+    ]
+  },
+  {
+    "id": "fort-margherita",
+    "subject": "Fort Margherita, Kuching",
+    "alt": "The white crenellated tower and walls of Fort Margherita on a grassy rise under a blue sky with clouds",
+    "recordIds": [
+      "4431c258-f6d3-4613-b363-f69625707a4e"
+    ],
+    "focus": "50% 55%",
+    "width": 1920,
+    "height": 1259,
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "kind": "photo",
+    "author": "Damian Pankowiec",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fort_Margherita_in_Kuching_sarawak.jpg",
+    "title": "Fort Margherita in Kuching sarawak.jpg",
+    "changes": "Resized, cropped for display and re-encoded as AVIF and WebP; metadata removed",
+    "originalSize": [
+      5674,
+      3721
+    ]
+  },
+  {
+    "id": "jongs-crocodile-farm",
+    "subject": "Entrance to Jong's Crocodile Farm and Zoo",
+    "alt": "Steps up to the entrance of Jong's Crocodile Farm and Zoo, decorated with red lanterns and potted plants",
+    "recordIds": [
+      "ced971c1-7318-42a7-8d73-86708726bc97"
+    ],
+    "focus": "50% 40%",
+    "width": 1920,
+    "height": 1424,
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "kind": "photo",
+    "author": "Cerevisae",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Entrance_into_Jong%27s_Crocodile_Farm_and_Zoo.jpg",
+    "title": "Entrance into Jong's Crocodile Farm and Zoo.jpg",
+    "changes": "Resized, cropped for display and re-encoded as AVIF and WebP; metadata removed",
+    "originalSize": [
+      4208,
+      3120
+    ]
+  },
+  {
+    "id": "kuching-wetlands",
+    "subject": "Salak River in Kuching Wetlands National Park, with Mount Santubong",
+    "alt": "Aerial view of the winding Salak River and mangrove channels of Kuching Wetlands National Park, with Mount Santubong in the distance",
+    "recordIds": [
+      "6d607822-5d6d-4dc9-b6c0-ea45ed5d9b23"
+    ],
+    "focus": "50% 55%",
+    "width": 1920,
+    "height": 1440,
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "kind": "photo",
+    "author": "Cerevisae",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Salak_River,_part_of_Kuching_Wetlands_National_Park,_and_Mount_Santubong.jpg",
+    "title": "Salak River, part of Kuching Wetlands National Park, and Mount Santubong.jpg",
+    "changes": "Resized, cropped for display and re-encoded as AVIF and WebP; metadata removed",
+    "originalSize": [
+      4187,
+      3141
+    ]
+  },
+  {
+    "id": "old-courthouse",
+    "subject": "Colonnade of the Old Court House complex, Kuching",
+    "alt": "The white columned verandah of the Old Court House complex beside a lawn and paved path, with trees and newer buildings behind",
+    "recordIds": [
+      "2d6e54b6-dc6b-4d6d-8a12-409843512cae"
+    ],
+    "focus": "55% 50%",
+    "width": 1920,
+    "height": 1161,
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "kind": "photo",
+    "author": "Yeo Jiun Tzen",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_Court_House_Complex,_Kuching_04.jpg",
+    "title": "Old Court House Complex, Kuching 04.jpg",
+    "changes": "Resized, cropped for display and re-encoded as AVIF and WebP; metadata removed",
+    "originalSize": [
+      3179,
+      1922
+    ]
+  },
+  {
+    "id": "satok-market-chillies",
+    "subject": "Chillies for sale at the Satok weekend market",
+    "alt": "Plates of red and green chillies laid out for sale on a market table at the Satok weekend market in Kuching",
+    "recordIds": [
+      "549f049b-fd8b-4496-9c3d-683581d3ed7a"
+    ],
+    "focus": "50% 50%",
+    "width": 1920,
+    "height": 1280,
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "kind": "photo",
+    "author": "Thomas Quine",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hot_chilies_for_sale_(26771119000).jpg",
+    "title": "Hot chilies for sale (26771119000).jpg",
+    "changes": "Resized, cropped for display and re-encoded as AVIF and WebP; metadata removed",
+    "originalSize": [
+      5472,
+      3648
+    ]
+  },
+  {
+    "id": "siniawan-old-street",
+    "subject": "Siniawan old shophouse street, home of the night market",
+    "alt": "The paved main street of Siniawan between two rows of old wooden shophouses hung with red lanterns",
+    "recordIds": [
+      "4f3627bc-ca3c-4b64-b3b6-bffa17f17037"
+    ],
+    "focus": "50% 50%",
+    "width": 1920,
+    "height": 1440,
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "kind": "photo",
+    "author": "Cerevisae",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Siniawan_night_market.jpg",
+    "title": "Siniawan night market.jpg",
+    "changes": "Resized, cropped for display and re-encoded as AVIF and WebP; metadata removed",
+    "originalSize": [
+      4608,
+      3456
+    ]
+  },
+  {
+    "id": "tua-pek-kong-temple",
+    "subject": "Tua Pek Kong Temple, Kuching",
+    "alt": "The red and gold roofs of Tua Pek Kong Temple behind a decorated wall, seen from the street in Kuching",
+    "recordIds": [
+      "498fab0e-207e-4e57-b07a-d2f77c65c2bb"
+    ],
+    "focus": "45% 55%",
+    "width": 1920,
+    "height": 1440,
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "kind": "photo",
+    "author": "Meandkancil2020",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tokong_Tua_Pek_Kong_di_Bandaraya_Kuching.jpg",
+    "title": "Tokong Tua Pek Kong di Bandaraya Kuching.jpg",
+    "changes": "Resized, cropped for display and re-encoded as AVIF and WebP; metadata removed",
+    "originalSize": [
+      2048,
+      1536
+    ]
+  },
+  {
+    "id": "wind-cave",
+    "subject": "Inside the Wind Cave, Bau",
+    "alt": "Looking up from the dark limestone interior of the Wind Cave towards an opening lit by daylight and plants",
+    "recordIds": [
+      "f2875d2e-f4ec-459b-97c8-37eab3410628"
+    ],
+    "focus": "60% 40%",
+    "width": 1920,
+    "height": 1277,
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "kind": "photo",
+    "author": "Alex Gooi",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sarawakwindcave.jpg",
+    "title": "Sarawakwindcave.jpg",
+    "changes": "Resized, cropped for display and re-encoded as AVIF and WebP; metadata removed",
+    "originalSize": [
+      3008,
+      2000
+    ]
+  },
+  {
     "id": "generated-hotel-room",
     "subject": "AI-generated illustration of a hotel room",
     "alt": "Illustration of a bright hotel room with a view of forested hills",

@@ -198,6 +198,136 @@
   "focus": "50% 55%"
  },
  {
+  "id": "annah-rais-house",
+  "commons": "File:Ana Rais (3679479656).jpg",
+  "subject": "Old wooden stilt house at Annah Rais, Padawan",
+  "alt": "A weathered wooden house raised on stilts among trees and plants in the Bidayuh village of Annah Rais",
+  "recordIds": [
+   "e3695794-120d-4cb6-8a41-622575b1ac82"
+  ],
+  "focus": "55% 45%"
+ },
+ {
+  "id": "chinese-history-museum",
+  "commons": "File:Chinese History Museum - Kuching.jpg",
+  "subject": "Chinese History Museum on the Kuching Waterfront",
+  "alt": "The pale pink single-storey Chinese History Museum behind a lawn and trees on the Kuching Waterfront",
+  "recordIds": [
+   "fbb8543c-d067-40cf-848e-8b87efc5324e"
+  ],
+  "focus": "50% 60%"
+ },
+ {
+  "id": "damai-beach",
+  "commons": "File:Beach and Jungle (23847471645).jpg",
+  "subject": "Damai Beach on the Santubong peninsula",
+  "alt": "A wide sandy beach and calm sea at Damai, with a forested headland under a blue sky",
+  "recordIds": [
+   "63d78bef-e6cc-4b69-92e4-2f87d3125489"
+  ],
+  "focus": "50% 55%"
+ },
+ {
+  "id": "darul-hana-bridge",
+  "commons": "File:Darul Hana Bridge, Kuching, Sarawak.jpg",
+  "subject": "Darul Hana Bridge over the Sarawak River",
+  "alt": "The curving Darul Hana pedestrian bridge and its tall pylons across the Sarawak River, seen from the Waterfront promenade",
+  "recordIds": [
+   "1481f310-7e55-41f6-99f1-25e6b5ea4c7c"
+  ],
+  "focus": "50% 40%"
+ },
+ {
+  "id": "fairy-cave",
+  "commons": "File:Fairy Cave, Bau, Kuching Sarawak, Malaysia 07.jpg",
+  "subject": "Inside Fairy Cave, Bau",
+  "alt": "Looking out from the dark interior of Fairy Cave through a wide opening fringed with rock formations towards green forest",
+  "recordIds": [
+   "79ddd71d-49b1-4afc-9070-e7c6800a6232"
+  ],
+  "focus": "50% 50%"
+ },
+ {
+  "id": "fort-margherita",
+  "commons": "File:Fort Margherita in Kuching sarawak.jpg",
+  "subject": "Fort Margherita, Kuching",
+  "alt": "The white crenellated tower and walls of Fort Margherita on a grassy rise under a blue sky with clouds",
+  "recordIds": [
+   "4431c258-f6d3-4613-b363-f69625707a4e"
+  ],
+  "focus": "50% 55%"
+ },
+ {
+  "id": "jongs-crocodile-farm",
+  "commons": "File:Entrance into Jong's Crocodile Farm and Zoo.jpg",
+  "subject": "Entrance to Jong's Crocodile Farm and Zoo",
+  "alt": "Steps up to the entrance of Jong's Crocodile Farm and Zoo, decorated with red lanterns and potted plants",
+  "recordIds": [
+   "ced971c1-7318-42a7-8d73-86708726bc97"
+  ],
+  "focus": "50% 40%"
+ },
+ {
+  "id": "kuching-wetlands",
+  "commons": "File:Salak River, part of Kuching Wetlands National Park, and Mount Santubong.jpg",
+  "subject": "Salak River in Kuching Wetlands National Park, with Mount Santubong",
+  "alt": "Aerial view of the winding Salak River and mangrove channels of Kuching Wetlands National Park, with Mount Santubong in the distance",
+  "recordIds": [
+   "6d607822-5d6d-4dc9-b6c0-ea45ed5d9b23"
+  ],
+  "focus": "50% 55%"
+ },
+ {
+  "id": "old-courthouse",
+  "commons": "File:Old Court House Complex, Kuching 04.jpg",
+  "subject": "Colonnade of the Old Court House complex, Kuching",
+  "alt": "The white columned verandah of the Old Court House complex beside a lawn and paved path, with trees and newer buildings behind",
+  "recordIds": [
+   "2d6e54b6-dc6b-4d6d-8a12-409843512cae"
+  ],
+  "focus": "55% 50%"
+ },
+ {
+  "id": "satok-market-chillies",
+  "commons": "File:Hot chilies for sale (26771119000).jpg",
+  "subject": "Chillies for sale at the Satok weekend market",
+  "alt": "Plates of red and green chillies laid out for sale on a market table at the Satok weekend market in Kuching",
+  "recordIds": [
+   "549f049b-fd8b-4496-9c3d-683581d3ed7a"
+  ],
+  "focus": "50% 50%"
+ },
+ {
+  "id": "siniawan-old-street",
+  "commons": "File:Siniawan night market.jpg",
+  "subject": "Siniawan old shophouse street, home of the night market",
+  "alt": "The paved main street of Siniawan between two rows of old wooden shophouses hung with red lanterns",
+  "recordIds": [
+   "4f3627bc-ca3c-4b64-b3b6-bffa17f17037"
+  ],
+  "focus": "50% 50%"
+ },
+ {
+  "id": "tua-pek-kong-temple",
+  "commons": "File:Tokong Tua Pek Kong di Bandaraya Kuching.jpg",
+  "subject": "Tua Pek Kong Temple, Kuching",
+  "alt": "The red and gold roofs of Tua Pek Kong Temple behind a decorated wall, seen from the street in Kuching",
+  "recordIds": [
+   "498fab0e-207e-4e57-b07a-d2f77c65c2bb"
+  ],
+  "focus": "45% 55%"
+ },
+ {
+  "id": "wind-cave",
+  "commons": "File:Sarawakwindcave.jpg",
+  "subject": "Inside the Wind Cave, Bau",
+  "alt": "Looking up from the dark limestone interior of the Wind Cave towards an opening lit by daylight and plants",
+  "recordIds": [
+   "f2875d2e-f4ec-459b-97c8-37eab3410628"
+  ],
+  "focus": "60% 40%"
+ },
+ {
   "id": "generated-hotel-room",
   "local": "scripts/media/originals/generated-hotel-room.webp",
   "subject": "AI-generated illustration of a hotel room",
