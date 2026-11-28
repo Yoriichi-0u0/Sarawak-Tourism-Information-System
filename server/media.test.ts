@@ -19,7 +19,7 @@ test("every library image records its subject, author, licence and source, with 
     assert.ok(asset.subject && asset.author && asset.changes, `${asset.id}: subject, author, changes`);
     if (asset.kind === "photo") {
       assert.match(asset.licence, accepted, `${asset.id}: accepted licence`);
-      assert.match(asset.sourceUrl, /^https:\/\/commons\.wikimedia\.org\/wiki\/File:/, `${asset.id}: source page`);
+      assert.match(asset.sourceUrl, /^https:\/\/(commons\.wikimedia\.org\/wiki\/File:|www\.flickr\.com\/photos\/[^/]+\/\d+\/$)/, `${asset.id}: source page`);
       if (!/^(CC0|Public domain)$/.test(asset.licence)) assert.match(asset.licenceUrl, /^https?:\/\/creativecommons\.org\//, `${asset.id}: licence link`);
     } else assert.equal(asset.recordIds.length, 0, `${asset.id}: an illustration never claims to depict a record`);
     for (const width of asset.widths) for (const format of ["avif", "webp"])

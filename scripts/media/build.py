@@ -4,8 +4,9 @@
 For each Wikimedia Commons source it re-reads the licence and author from the Commons API and stops if the
 licence is not one STIS accepts. It then downloads a 1600 px rendition into a cache folder outside the
 repository, resizes it with macOS `sips`, encodes AVIF (avifenc) and WebP (cwebp) without metadata into
-public/media, and writes the typed manifest src/shared/mediaLibrary.ts. Local sources (generated
-illustrations) go through the same pipeline. Encoded files that already exist are kept, so adding a source
+public/media, and writes the typed manifest src/shared/mediaLibrary.ts. Flickr sources are checked the same way
+through Flickr's public oEmbed endpoint, which reports the current licence and author; Flickr serves at most
+1024 px without an API key. Local sources (generated illustrations) go through the same pipeline. Encoded files that already exist are kept, so adding a source
 only encodes the new images. To re-encode an image (for example after changing its source file), delete its
 files in public/media first.
 
@@ -75,6 +76,19 @@ def main():
                       "originalSize": [info["width"], info["height"]]}
             if not os.path.exists(original):
                 open(original, "wb").write(fetch(info["thumburl"]))
+                time.sleep(1)
+        elif "flickr" in source:
+            # Flickr's public oEmbed endpoint reports the photo's current licence and author without an API key.
+            if not re.match(r"^https://www\.flickr\.com/photos/[^/]+/\d+/$", source["flickr"]): sys.exit(f"{source['id']}: use the photo page URL")
+            info = fetch("https://www.flickr.com/services/oembed/?" + urllib.parse.urlencode({"format": "json", "url": source["flickr"]}), json_reply=True)
+            licence = info.get("license", "")
+            if not ACCEPTED.match(licence): sys.exit(f"{source['id']}: licence '{licence}' is not accepted")
+            credit = {"kind": "photo", "author": source.get("author") or info.get("author_name") or "Unknown author", "licence": licence,
+                      "licenceUrl": info.get("license_url", ""), "source": "Flickr", "sourceUrl": info["web_page"], "title": info.get("title", ""),
+                      "changes": "Resized, cropped for display and re-encoded as AVIF and WebP; metadata removed",
+                      "originalSize": [info["width"], info["height"]]}
+            if not os.path.exists(original):
+                open(original, "wb").write(fetch(info["url"]))
                 time.sleep(1)
         else:
             if TOOLS: run("sips", "-s", "format", "jpeg", os.path.join(ROOT, source["local"]), "--out", original)
