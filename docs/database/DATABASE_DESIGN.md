@@ -4,16 +4,12 @@ This document explains the verified design of schema `stis` on Supabase PostgreS
 tables relate, and why. The structure was checked against production on 25 November 2026 (`DATABASE_AUDIT.md` §4). The
 diagrams in `DATABASE_ERD.drawio` are generated from the same catalog snapshot.
 
-## 1. Two separate database designs
+## 1. Scope
 
-| | AS03 assessment build | Full-system release (this document) |
-|---|---|---|
-| Purpose | Coursework submission for SWE30003 AS03 (four tasks: T1, T5, T6, T8) | Public product covering T1–T8, accounts, staff management and the full trip lifecycle |
-| Engine | SQLite through Node.js | PostgreSQL 17 on Supabase (Singapore); PGlite and PostgreSQL in tests |
-| Source | Branch `codex/as03-system`, verified release `644443f` | Branch `main` |
-| Documentation | AS03 report and its diagrams (unchanged) | `docs/database/` |
-
-The two must not be mixed. Nothing in this folder describes, or should be copied into, the AS03 report.
+This is the database of the full system, which the SWE30003 AS03 report documents at tag `as03-final`. The same schema runs on
+PostgreSQL 17 on Supabase (Singapore) when hosted and in PGlite (PostgreSQL compiled to WebAssembly) on a local computer, built
+from the same files in `supabase/migrations/`. The earlier SQLite prototype (commit `644443f`) used a different, eight-table schema
+that is no longer part of the submission.
 
 ## 2. Subject areas and table purposes
 

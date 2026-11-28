@@ -116,6 +116,10 @@ function AddToTrip({ item, onClose }: { item: TourismItem; onClose: () => void }
           body: { title: draft.title, date: draft.date, endDate: draft.endDate || undefined, provisional: draft.provisional } });
         plan = created.plan;
         if (created.guest) { link = { id: created.plan.id, token: created.guest }; setGuest(link); }
+        else setTrips((list) => [{ id: created.plan.id, title: created.plan.title, date: created.plan.date, endDate: created.plan.endDate,
+          provisional: created.plan.provisional, entryCount: 0, updatedAt: "" }, ...(list ?? [])]);
+        setChoice(created.plan.id);
+        setTarget(created.plan);
       }
       if (!plan) throw new Error("Choose a trip.");
       const added = await api<ReviewedPlan>(`itineraries/${plan.id}`, { method: "PUT", guest: link?.id === plan.id ? link.token : undefined,
