@@ -1,0 +1,8 @@
+[
+  { "path": "/api/v1/catalog/destination", "schedule": "0 0 * * *" },
+  { "path": "/api/v1/catalog/accommodation", "schedule": "0 4 * * *" },
+  { "path": "/api/v1/catalog/dining", "schedule": "0 8 * * *" },
+  { "path": "/api/v1/catalog/transportation", "schedule": "0 12 * * *" },
+  { "path": "/api/v1/catalog/event", "schedule": "0 16 * * *" },
+  { "path": "/api/v1/catalog/visitor", "schedule": "0 20 * * *" }
+]

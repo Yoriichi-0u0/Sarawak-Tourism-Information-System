@@ -1,5 +1,5 @@
 // Packages the built client and the bundled API as Vercel Build Output API v3 (.vercel/output).
-import { cpSync, mkdirSync, rmSync, writeFileSync } from "node:fs";
+import { cpSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { build } from "esbuild";
 
 const out = ".vercel/output";
@@ -47,5 +47,7 @@ writeFileSync(`${out}/config.json`, JSON.stringify({
     { handle: "filesystem" },
     { src: "/(.*)", dest: "/index.html" },
   ],
+  // Daily catalogue reads, so Supabase does not pause the free database for inactivity.
+  crons: JSON.parse(readFileSync("scripts/keep-alive-crons.json", "utf8")),
 }, null, 2));
 console.log(`Vercel output written to ${out}`);

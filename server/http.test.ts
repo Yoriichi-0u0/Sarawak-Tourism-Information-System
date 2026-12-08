@@ -1,4 +1,5 @@
 import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
 import { createServer, request as send } from "node:http";
 import type { AddressInfo } from "node:net";
 import { test, type TestContext } from "node:test";
@@ -408,3 +409,17 @@ test("view-only trip links travel in an Authorization header, never in the logge
   assert.ok(logs.every((entry) => !JSON.stringify(entry).includes(token)), "the token is never logged");
 });
 
+test("the daily keep-alive jobs each read live catalogue data, at different hours", async (t) => {
+  const { call } = await serve(t);
+  const crons: { path: string; schedule: string }[] = JSON.parse(readFileSync("scripts/keep-alive-crons.json", "utf8"));
+  assert.ok(crons.length >= 4, "Supabase expects a few database requests a day");
+  const hours = crons.map(({ schedule }) => /^0 (\d{1,2}) \* \* \*$/.exec(schedule)?.[1]);
+  assert.ok(hours.every((hour) => hour !== undefined && Number(hour) < 24), "Vercel Hobby allows each job once a day only");
+  assert.equal(new Set(hours).size, crons.length);
+  for (const { path } of crons) {
+    const reply = await call({ path });
+    assert.equal(reply.status, 200, `${path}: ${reply.text}`);
+    assert.ok(Array.isArray(reply.body), path);
+    assert.equal(reply.headers.get("cache-control"), "no-store");
+  }
+});

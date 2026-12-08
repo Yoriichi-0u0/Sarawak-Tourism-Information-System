@@ -8,6 +8,12 @@
 - **Rollback:** the last static-prototype deployment is `sarawak-tourism-information-system-d9kmd9242.vercel.app`. Run `vercel rollback <that URL>`, or revert the PR #8 merge on `main`. The database needs no rollback for the prototype, which does not use it.
 - **Supabase project** `lblnltxpoaaqxbqrkoki` (`ap-southeast-1`, Postgres 17). STIS tables live in schema `stis`, which the Supabase Data API does not expose. RLS is on everywhere, and only the `stis_api` role has a policy.
 
+## Keeping the free database awake
+
+Supabase pauses a Free plan project after about a week without enough database requests. `scripts/keep-alive-crons.json` lists six Vercel Cron Jobs, and `scripts/build-vercel.mjs` adds them to the production build. Each one reads a public catalogue page from the database once a day, about four hours apart, because the Hobby plan limits a job to one run a day. They only read, need no secret and run only on production.
+
+To check them, open the project in Vercel, then Observability, Schedules, Cron Jobs. A run counts only if the request returned 200. To stop them, remove the entries and redeploy, or use **Disable Cron Jobs** there. Only a paid Supabase plan guarantees that the project is never paused.
+
 ## Database role
 
 The API connects as `stis_api` through the Supavisor transaction pooler:
